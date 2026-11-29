@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-10-29T01:00+09:00",
-   "min_price": 438600,
-   "passengers": 2,
-   "depart": "2027-01-30",
-   "ret": "2027-02-03",
-   "airport": "NRT",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-10-29T03:00+09:00",
    "min_price": 624600,
    "passengers": 2,
@@ -4018,6 +4008,16 @@
    "airport": "NRT",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-11-29T11:00+09:00",
+   "min_price": 691686,
+   "passengers": 2,
+   "depart": "2027-01-15",
+   "ret": "2027-01-19",
+   "airport": "NRT",
+   "queried": 15,
+   "quick": true
   }
  ],
  "combos": {
@@ -4031,9 +4031,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDkoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMTIoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-09|2027-01-12|NRT": {
-   "price": 762964,
+   "price": 771400,
    "passengers": 2,
-   "at": "2026-11-29T09:00+09:00",
+   "at": "2026-11-29T11:00+09:00",
    "airlines": [
     "제주항공"
    ],
@@ -4069,7 +4069,7 @@
   "2027-01-15|2027-01-18|NRT": {
    "price": 707402,
    "passengers": 2,
-   "at": "2026-11-29T07:00+09:00",
+   "at": "2026-11-29T11:00+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
@@ -4087,7 +4087,7 @@
   "2027-01-15|2027-01-19|NRT": {
    "price": 691686,
    "passengers": 2,
-   "at": "2026-11-29T09:00+09:00",
+   "at": "2026-11-29T11:00+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],

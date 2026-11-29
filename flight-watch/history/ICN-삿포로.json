@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-10-28T07:00+09:00",
-   "min_price": 378300,
-   "passengers": 1,
-   "depart": "2027-03-13",
-   "ret": "2027-03-16",
-   "airport": "CTS",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-10-28T09:00+09:00",
    "min_price": 378300,
    "passengers": 1,
@@ -4018,6 +4008,16 @@
    "airport": "CTS",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-11-29T11:00+09:00",
+   "min_price": 385500,
+   "passengers": 1,
+   "depart": "2027-03-19",
+   "ret": "2027-03-23",
+   "airport": "CTS",
+   "queried": 15,
+   "quick": true
   }
  ],
  "combos": {
@@ -4555,7 +4555,7 @@
   "2027-03-19|2027-03-23|CTS": {
    "price": 385500,
    "passengers": 1,
-   "at": "2026-11-29T09:00+09:00",
+   "at": "2026-11-29T11:00+09:00",
    "airlines": [
     "진에어"
    ],
