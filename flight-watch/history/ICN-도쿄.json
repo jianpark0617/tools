@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-10-29T07:00+09:00",
-   "min_price": 485800,
-   "passengers": 2,
-   "depart": "2027-01-30",
-   "ret": "2027-02-03",
-   "airport": "NRT",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-10-29T09:00+09:00",
    "min_price": 485800,
    "passengers": 2,
@@ -4018,13 +4008,23 @@
    "airport": "NRT",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-11-29T16:20+09:00",
+   "min_price": 691686,
+   "passengers": 2,
+   "depart": "2027-01-15",
+   "ret": "2027-01-19",
+   "airport": "NRT",
+   "queried": 60,
+   "quick": false
   }
  ],
  "combos": {
   "2027-01-09|2027-01-12|HND": {
-   "price": 894292,
+   "price": 893500,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4049,18 +4049,18 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDkoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMTMoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-09|2027-01-13|NRT": {
-   "price": 781200,
+   "price": 781600,
    "passengers": 2,
-   "at": "2026-11-28T03:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "에어서울"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDkoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMTMoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-15|2027-01-18|HND": {
-   "price": 966336,
+   "price": 965388,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4069,7 +4069,7 @@
   "2027-01-15|2027-01-18|NRT": {
    "price": 707402,
    "passengers": 2,
-   "at": "2026-11-29T15:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
@@ -4078,7 +4078,7 @@
   "2027-01-15|2027-01-19|HND": {
    "price": 1016800,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4087,7 +4087,7 @@
   "2027-01-15|2027-01-19|NRT": {
    "price": 691686,
    "passengers": 2,
-   "at": "2026-11-29T13:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
@@ -4112,9 +4112,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTYoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMTkoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-16|2027-01-20|HND": {
-   "price": 966336,
+   "price": 965388,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4123,16 +4123,16 @@
   "2027-01-16|2027-01-20|NRT": {
    "price": 707402,
    "passengers": 2,
-   "at": "2026-11-29T15:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTYoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMjAoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-22|2027-01-25|HND": {
-   "price": 928480,
+   "price": 923940,
    "passengers": 2,
-   "at": "2026-11-25T17:26+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4141,7 +4141,7 @@
   "2027-01-22|2027-01-25|NRT": {
    "price": 736838,
    "passengers": 2,
-   "at": "2026-11-29T15:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4159,34 +4159,34 @@
   "2027-01-22|2027-01-26|NRT": {
    "price": 736838,
    "passengers": 2,
-   "at": "2026-11-29T15:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "에어서울"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjIoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMjYoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-23|2027-01-26|HND": {
-   "price": 1016800,
+   "price": 923940,
    "passengers": 2,
-   "at": "2026-11-26T17:19+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
-    "대한항공"
+    "피치항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjMoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMjYoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-23|2027-01-26|NRT": {
    "price": 740838,
    "passengers": 2,
-   "at": "2026-11-29T15:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjMoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMjYoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-23|2027-01-27|HND": {
-   "price": 970104,
+   "price": 853388,
    "passengers": 2,
-   "at": "2026-11-26T17:19+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4195,16 +4195,16 @@
   "2027-01-23|2027-01-27|NRT": {
    "price": 737494,
    "passengers": 2,
-   "at": "2026-11-29T13:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjMoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMjcoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-29|2027-02-01|HND": {
-   "price": 987028,
+   "price": 987136,
    "passengers": 2,
-   "at": "2026-11-28T16:42+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4213,16 +4213,16 @@
   "2027-01-29|2027-02-01|NRT": {
    "price": 751488,
    "passengers": 2,
-   "at": "2026-11-29T15:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMDEoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-29|2027-02-02|HND": {
-   "price": 923844,
+   "price": 923940,
    "passengers": 2,
-   "at": "2026-11-28T16:42+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4231,16 +4231,16 @@
   "2027-01-29|2027-02-02|NRT": {
    "price": 693810,
    "passengers": 2,
-   "at": "2026-11-29T13:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMDIoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-30|2027-02-02|HND": {
-   "price": 925040,
+   "price": 923940,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4249,7 +4249,7 @@
   "2027-01-30|2027-02-02|NRT": {
    "price": 693810,
    "passengers": 2,
-   "at": "2026-11-29T15:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
@@ -4267,16 +4267,16 @@
   "2027-01-30|2027-02-03|NRT": {
    "price": 693810,
    "passengers": 2,
-   "at": "2026-11-29T15:00+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMzAoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMDMoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-05|2027-02-08|HND": {
-   "price": 1318572,
+   "price": 1317336,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4294,16 +4294,16 @@
   "2027-02-05|2027-02-09|HND": {
    "price": 1486800,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDUoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMDkoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-05|2027-02-09|NRT": {
-   "price": 1175580,
+   "price": 1173946,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "에어프레미아"
    ],
@@ -4312,7 +4312,7 @@
   "2027-02-06|2027-02-09|HND": {
    "price": 1327400,
    "passengers": 2,
-   "at": "2026-11-25T17:26+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4321,7 +4321,7 @@
   "2027-02-06|2027-02-09|NRT": {
    "price": 1276400,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4330,27 +4330,27 @@
   "2027-02-06|2027-02-10|HND": {
    "price": 1327400,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDYoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMTAoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-06|2027-02-10|NRT": {
-   "price": 1228736,
+   "price": 1227322,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDYoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMTAoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-12|2027-02-15|HND": {
-   "price": 1040698,
+   "price": 1106800,
    "passengers": 2,
-   "at": "2026-11-26T17:19+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
-    "피치항공"
+    "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTIoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMTUoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
@@ -4366,7 +4366,7 @@
   "2027-02-12|2027-02-16|HND": {
    "price": 1016800,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4382,9 +4382,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTIoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMTYoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-13|2027-02-16|HND": {
-   "price": 1037040,
+   "price": 1035940,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4400,18 +4400,18 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTMoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMTYoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-13|2027-02-17|HND": {
-   "price": 1037040,
+   "price": 1035940,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTMoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMTcoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-13|2027-02-17|NRT": {
-   "price": 842120,
+   "price": 841248,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
@@ -4438,70 +4438,70 @@
   "2027-02-19|2027-02-23|HND": {
    "price": 1016800,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTkoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMjMoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-19|2027-02-23|NRT": {
-   "price": 795512,
+   "price": 800740,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
-    "제주항공"
+    "ZIPAIR Tokyo"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTkoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMjMoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-20|2027-02-23|HND": {
    "price": 1016800,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMjMoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-20|2027-02-23|NRT": {
-   "price": 795512,
+   "price": 815940,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
-    "제주항공"
+    "피치항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMjMoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-20|2027-02-24|HND": {
    "price": 1016800,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMjQoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-20|2027-02-24|NRT": {
-   "price": 830336,
+   "price": 815940,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
-    "제주항공"
+    "피치항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjAoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMjQoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-26|2027-03-01|HND": {
-   "price": 1349322,
+   "price": 1347694,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDMtMDEoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-26|2027-03-01|NRT": {
-   "price": 993580,
+   "price": 992382,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
@@ -4526,27 +4526,27 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDMtMDIoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-27|2027-03-02|HND": {
-   "price": 1134372,
+   "price": 1167136,
    "passengers": 2,
-   "at": "2026-11-27T17:22+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjcoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDMtMDIoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-27|2027-03-02|NRT": {
-   "price": 876106,
+   "price": 876188,
    "passengers": 2,
-   "at": "2026-11-28T16:42+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjcoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDMtMDIoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-27|2027-03-03|HND": {
-   "price": 1126912,
+   "price": 1127012,
    "passengers": 2,
-   "at": "2026-11-28T16:42+09:00",
+   "at": "2026-11-29T16:20+09:00",
    "airlines": [
     "피치항공"
    ],
