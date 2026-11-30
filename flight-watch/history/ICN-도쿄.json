@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-10-30T19:00+09:00",
-   "min_price": 628000,
-   "passengers": 2,
-   "depart": "2027-02-27",
-   "ret": "2027-03-03",
-   "airport": "NRT",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-10-30T21:00+09:00",
    "min_price": 628000,
    "passengers": 2,
@@ -4018,6 +4008,16 @@
    "airport": "NRT",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-12-01T07:00+09:00",
+   "min_price": 691428,
+   "passengers": 2,
+   "depart": "2027-01-30",
+   "ret": "2027-02-03",
+   "airport": "NRT",
+   "queried": 15,
+   "quick": true
   }
  ],
  "combos": {
@@ -4031,9 +4031,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDkoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMTIoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-09|2027-01-12|NRT": {
-   "price": 768612,
+   "price": 768584,
    "passengers": 2,
-   "at": "2026-12-01T05:00+09:00",
+   "at": "2026-12-01T07:00+09:00",
    "airlines": [
     "에어프레미아"
    ],
@@ -4085,9 +4085,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTUoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMTkoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-15|2027-01-19|NRT": {
-   "price": 743208,
+   "price": 743176,
    "passengers": 2,
-   "at": "2026-12-01T05:00+09:00",
+   "at": "2026-12-01T07:00+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
@@ -4265,9 +4265,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMzAoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMDMoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-30|2027-02-03|NRT": {
-   "price": 691526,
+   "price": 691428,
    "passengers": 2,
-   "at": "2026-12-01T03:00+09:00",
+   "at": "2026-12-01T07:00+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
@@ -4879,7 +4879,7 @@
   "2027-01-01|2027-01-05|NRT": {
    "price": 765200,
    "passengers": 2,
-   "at": "2026-12-01T05:00+09:00",
+   "at": "2026-12-01T07:00+09:00",
    "airlines": [
     "에어서울"
    ],
