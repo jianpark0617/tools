@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-02T01:00+09:00",
-   "min_price": 264900,
-   "passengers": 1,
-   "depart": "2026-12-05",
-   "ret": "2026-12-09",
-   "airport": "KIX",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-02T03:00+09:00",
    "min_price": 264900,
    "passengers": 1,
@@ -4018,6 +4008,16 @@
    "airport": "KIX",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-12-04T09:00+09:00",
+   "min_price": 293046,
+   "passengers": 1,
+   "depart": "2027-01-29",
+   "ret": "2027-02-02",
+   "airport": "KIX",
+   "queried": 15,
+   "quick": true
   }
  ],
  "combos": {
@@ -4033,7 +4033,7 @@
   "2026-12-05|2026-12-09|KIX": {
    "price": 332200,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4159,7 +4159,7 @@
   "2027-01-01|2027-01-05|KIX": {
    "price": 307700,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4168,7 +4168,7 @@
   "2027-01-02|2027-01-05|KIX": {
    "price": 317700,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4186,7 +4186,7 @@
   "2027-01-08|2027-01-11|KIX": {
    "price": 332200,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4195,7 +4195,7 @@
   "2027-01-08|2027-01-12|KIX": {
    "price": 332200,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4247,9 +4247,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTYoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMTkoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-16|2027-01-20|KIX": {
-   "price": 304500,
+   "price": 304694,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4267,7 +4267,7 @@
   "2027-01-22|2027-01-26|KIX": {
    "price": 312200,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4285,7 +4285,7 @@
   "2027-01-23|2027-01-27|KIX": {
    "price": 332200,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4301,27 +4301,27 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDItMDEoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-29|2027-02-02|KIX": {
-   "price": 319481,
+   "price": 293046,
    "passengers": 1,
-   "at": "2026-12-04T05:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
-    "에어부산"
+    "피치항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDItMDIoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-30|2027-02-02|KIX": {
-   "price": 292874,
+   "price": 293046,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "피치항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMzAoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDItMDIoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-30|2027-02-03|KIX": {
-   "price": 292874,
+   "price": 293046,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4364,9 +4364,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDYoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDItMTAoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-02-12|2027-02-15|KIX": {
-   "price": 340926,
+   "price": 341141,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4409,9 +4409,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTkoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDItMjIoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-02-19|2027-02-23|KIX": {
-   "price": 341320,
+   "price": 329514,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4429,7 +4429,7 @@
   "2027-02-20|2027-02-24|KIX": {
    "price": 336900,
    "passengers": 1,
-   "at": "2026-12-04T07:00+09:00",
+   "at": "2026-12-04T09:00+09:00",
    "airlines": [
     "에어부산"
    ],
