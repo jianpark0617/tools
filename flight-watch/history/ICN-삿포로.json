@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-04T21:00+09:00",
-   "min_price": 429300,
-   "passengers": 1,
-   "depart": "2027-03-13",
-   "ret": "2027-03-17",
-   "airport": "CTS",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-04T23:00+09:00",
    "min_price": 429300,
    "passengers": 1,
@@ -4018,6 +4008,16 @@
    "airport": "CTS",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-12-07T13:00+09:00",
+   "min_price": 369602,
+   "passengers": 1,
+   "depart": "2027-03-20",
+   "ret": "2027-03-24",
+   "airport": "CTS",
+   "queried": 15,
+   "quick": true
   }
  ],
  "combos": {
@@ -4438,7 +4438,7 @@
   "2027-03-05|2027-03-08|CTS": {
    "price": 421000,
    "passengers": 1,
-   "at": "2026-12-07T07:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4447,7 +4447,7 @@
   "2027-03-05|2027-03-09|CTS": {
    "price": 421000,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4474,7 +4474,7 @@
   "2027-03-12|2027-03-15|CTS": {
    "price": 401000,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4483,7 +4483,7 @@
   "2027-03-12|2027-03-16|CTS": {
    "price": 391000,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4492,7 +4492,7 @@
   "2027-03-13|2027-03-16|CTS": {
    "price": 401000,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4501,7 +4501,7 @@
   "2027-03-13|2027-03-17|CTS": {
    "price": 371000,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4510,7 +4510,7 @@
   "2027-03-19|2027-03-22|CTS": {
    "price": 371000,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4519,7 +4519,7 @@
   "2027-03-19|2027-03-23|CTS": {
    "price": 381000,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4528,52 +4528,52 @@
   "2027-03-20|2027-03-23|CTS": {
    "price": 381000,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjAoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDMtMjMoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-03-20|2027-03-24|CTS": {
-   "price": 370117,
+   "price": 369602,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjAoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDMtMjQoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-03-26|2027-03-29|CTS": {
-   "price": 389782,
+   "price": 388993,
    "passengers": 1,
-   "at": "2026-12-07T09:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjYoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDMtMjkoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-03-26|2027-03-30|CTS": {
-   "price": 373298,
+   "price": 372645,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjYoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDMtMzAoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-03-27|2027-03-30|CTS": {
-   "price": 373298,
+   "price": 372645,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjcoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDMtMzAoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-03-27|2027-03-31|CTS": {
-   "price": 373298,
+   "price": 372645,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4582,7 +4582,7 @@
   "2027-04-02|2027-04-05|CTS": {
    "price": 427800,
    "passengers": 1,
-   "at": "2026-12-07T11:00+09:00",
+   "at": "2026-12-07T13:00+09:00",
    "airlines": [
     "대한항공"
    ],
