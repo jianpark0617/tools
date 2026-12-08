@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-05T23:00+09:00",
-   "min_price": 429100,
-   "passengers": 1,
-   "depart": "2027-03-13",
-   "ret": "2027-03-17",
-   "airport": "CTS",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-06T01:00+09:00",
    "min_price": 429100,
    "passengers": 1,
@@ -4018,6 +4008,16 @@
    "airport": "CTS",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-12-08T17:00+09:00",
+   "min_price": 370800,
+   "passengers": 1,
+   "depart": "2027-03-19",
+   "ret": "2027-03-22",
+   "airport": "CTS",
+   "queried": 15,
+   "quick": true
   }
  ],
  "combos": {
@@ -4510,7 +4510,7 @@
   "2027-03-19|2027-03-22|CTS": {
    "price": 370800,
    "passengers": 1,
-   "at": "2026-12-08T15:00+09:00",
+   "at": "2026-12-08T17:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4528,16 +4528,16 @@
   "2027-03-20|2027-03-23|CTS": {
    "price": 380800,
    "passengers": 1,
-   "at": "2026-12-08T15:00+09:00",
+   "at": "2026-12-08T17:00+09:00",
    "airlines": [
     "진에어"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjAoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDMtMjMoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-03-20|2027-03-24|CTS": {
-   "price": 370433,
+   "price": 370854,
    "passengers": 1,
-   "at": "2026-12-08T15:00+09:00",
+   "at": "2026-12-08T17:00+09:00",
    "airlines": [
     "진에어"
    ],
