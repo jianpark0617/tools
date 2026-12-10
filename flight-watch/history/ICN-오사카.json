@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-08T11:00+09:00",
-   "min_price": 287674,
-   "passengers": 1,
-   "depart": "2026-12-19",
-   "ret": "2026-12-23",
-   "airport": "KIX",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-08T13:00+09:00",
    "min_price": 287674,
    "passengers": 1,
@@ -4018,6 +4008,16 @@
    "airport": "KIX",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-12-10T21:00+09:00",
+   "min_price": 293073,
+   "passengers": 1,
+   "depart": "2027-01-30",
+   "ret": "2027-02-03",
+   "airport": "KIX",
+   "queried": 15,
+   "quick": true
   }
  ],
  "combos": {
@@ -4150,7 +4150,7 @@
   "2027-01-02|2027-01-05|KIX": {
    "price": 318500,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4159,7 +4159,7 @@
   "2027-01-02|2027-01-06|KIX": {
    "price": 318500,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4175,11 +4175,11 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMTEoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-08|2027-01-12|KIX": {
-   "price": 342481,
+   "price": 361900,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
-    "대한항공"
+    "에어서울"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMTIoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
@@ -4247,11 +4247,11 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjIoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMjUoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-22|2027-01-26|KIX": {
-   "price": 344509,
+   "price": 343900,
    "passengers": 1,
-   "at": "2026-12-09T20:13+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
-    "에어서울"
+    "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjIoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMjYoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
@@ -4267,7 +4267,7 @@
   "2027-01-23|2027-01-27|KIX": {
    "price": 338500,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4285,7 +4285,7 @@
   "2027-01-29|2027-02-02|KIX": {
    "price": 329688,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4294,7 +4294,7 @@
   "2027-01-30|2027-02-02|KIX": {
    "price": 317688,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4303,7 +4303,7 @@
   "2027-01-30|2027-02-03|KIX": {
    "price": 293073,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4357,7 +4357,7 @@
   "2027-02-12|2027-02-16|KIX": {
    "price": 331329,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4366,7 +4366,7 @@
   "2027-02-13|2027-02-16|KIX": {
    "price": 341900,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4393,7 +4393,7 @@
   "2027-02-19|2027-02-23|KIX": {
    "price": 341900,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4402,7 +4402,7 @@
   "2027-02-20|2027-02-23|KIX": {
    "price": 341900,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4411,7 +4411,7 @@
   "2027-02-20|2027-02-24|KIX": {
    "price": 331900,
    "passengers": 1,
-   "at": "2026-12-10T19:00+09:00",
+   "at": "2026-12-10T21:00+09:00",
    "airlines": [
     "에어서울"
    ],
