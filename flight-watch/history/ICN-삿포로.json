@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-08T01:00+09:00",
-   "min_price": 436800,
-   "passengers": 1,
-   "depart": "2027-03-19",
-   "ret": "2027-03-22",
-   "airport": "CTS",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-08T03:00+09:00",
    "min_price": 436800,
    "passengers": 1,
@@ -4018,6 +4008,16 @@
    "airport": "CTS",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-12-10T23:25+09:00",
+   "min_price": 427800,
+   "passengers": 1,
+   "depart": "2027-04-16",
+   "ret": "2027-04-19",
+   "airport": "CTS",
+   "queried": 60,
+   "quick": false
   }
  ],
  "combos": {
@@ -4654,7 +4654,7 @@
   "2027-04-16|2027-04-19|CTS": {
    "price": 427800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4663,7 +4663,7 @@
   "2027-04-16|2027-04-20|CTS": {
    "price": 427800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4672,16 +4672,16 @@
   "2027-04-17|2027-04-20|CTS": {
    "price": 457800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMTcoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDQtMjAoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-04-17|2027-04-21|CTS": {
-   "price": 458200,
+   "price": 457800,
    "passengers": 1,
-   "at": "2026-12-03T06:31+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4690,7 +4690,7 @@
   "2027-04-23|2027-04-26|CTS": {
    "price": 427800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4699,7 +4699,7 @@
   "2027-04-23|2027-04-27|CTS": {
    "price": 427800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4708,7 +4708,7 @@
   "2027-04-24|2027-04-27|CTS": {
    "price": 457800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4717,7 +4717,7 @@
   "2027-04-24|2027-04-28|CTS": {
    "price": 457800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4726,7 +4726,7 @@
   "2027-04-30|2027-05-03|CTS": {
    "price": 942800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4735,25 +4735,25 @@
   "2027-04-30|2027-05-04|CTS": {
    "price": 922800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMzAoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDUtMDQoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-01|2027-05-04|CTS": {
-   "price": 947100,
+   "price": 954100,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
-    "Trinity Airways"
+    "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMDEoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDUtMDQoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-01|2027-05-05|CTS": {
-   "price": 946338,
+   "price": 948442,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
@@ -4762,7 +4762,7 @@
   "2027-05-07|2027-05-10|CTS": {
    "price": 457800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4771,7 +4771,7 @@
   "2027-05-07|2027-05-11|CTS": {
    "price": 457800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4780,7 +4780,7 @@
   "2027-05-08|2027-05-11|CTS": {
    "price": 487800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4789,25 +4789,25 @@
   "2027-05-08|2027-05-12|CTS": {
    "price": 487800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMDgoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDUtMTIoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-14|2027-05-17|CTS": {
-   "price": 638026,
+   "price": 638925,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMTQoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDUtMTcoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-14|2027-05-18|CTS": {
-   "price": 556251,
+   "price": 556916,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
@@ -4816,7 +4816,7 @@
   "2027-05-15|2027-05-18|CTS": {
    "price": 457800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4825,7 +4825,7 @@
   "2027-05-15|2027-05-19|CTS": {
    "price": 457800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4834,16 +4834,16 @@
   "2027-05-21|2027-05-24|CTS": {
    "price": 487800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjEoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDUtMjQoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-21|2027-05-25|CTS": {
-   "price": 458200,
+   "price": 457800,
    "passengers": 1,
-   "at": "2026-12-03T06:31+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -4852,124 +4852,124 @@
   "2027-05-22|2027-05-25|CTS": {
    "price": 457800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjIoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDUtMjUoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-22|2027-05-26|CTS": {
-   "price": 458200,
+   "price": 457800,
    "passengers": 1,
-   "at": "2026-12-03T06:31+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjIoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDUtMjYoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-28|2027-05-31|CTS": {
-   "price": 526918,
+   "price": 457800,
    "passengers": 1,
-   "at": "2026-11-26T17:19+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
-    "Trinity Airways"
+    "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjgoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDUtMzEoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-28|2027-06-01|CTS": {
    "price": 457800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjgoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMDEoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-29|2027-06-01|CTS": {
-   "price": 518200,
+   "price": 517800,
    "passengers": 1,
-   "at": "2026-12-03T06:31+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjkoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMDEoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-05-29|2027-06-02|CTS": {
-   "price": 487800,
+   "price": 517800,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjkoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMDIoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-04|2027-06-07|CTS": {
-   "price": 615825,
+   "price": 614322,
    "passengers": 1,
-   "at": "2026-12-03T06:31+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDQoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMDcoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-04|2027-06-08|CTS": {
-   "price": 572606,
+   "price": 573317,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDQoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMDgoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-05|2027-06-08|CTS": {
-   "price": 572606,
+   "price": 573317,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDUoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMDgoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-05|2027-06-09|CTS": {
-   "price": 572606,
+   "price": 573317,
    "passengers": 1,
-   "at": "2026-12-07T17:10+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDUoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMDkoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-11|2027-06-14|CTS": {
-   "price": 615277,
+   "price": 614322,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMTEoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMTQoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-11|2027-06-15|CTS": {
-   "price": 574138,
+   "price": 573317,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMTEoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMTUoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-12|2027-06-15|CTS": {
-   "price": 574138,
+   "price": 573317,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMTIoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMTUoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-12|2027-06-16|CTS": {
-   "price": 574138,
+   "price": 573317,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
@@ -4978,34 +4978,34 @@
   "2027-06-18|2027-06-21|CTS": {
    "price": 637800,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMTgoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMjEoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-18|2027-06-22|CTS": {
-   "price": 615277,
+   "price": 614322,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMTgoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMjIoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-19|2027-06-22|CTS": {
-   "price": 615277,
+   "price": 614322,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMTkoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMjIoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-19|2027-06-23|CTS": {
-   "price": 615277,
+   "price": 614322,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
@@ -5014,7 +5014,7 @@
   "2027-06-25|2027-06-28|CTS": {
    "price": 637800,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -5023,7 +5023,7 @@
   "2027-06-25|2027-06-29|CTS": {
    "price": 637800,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -5032,7 +5032,7 @@
   "2027-06-26|2027-06-29|CTS": {
    "price": 637800,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -5041,7 +5041,7 @@
   "2027-06-26|2027-06-30|CTS": {
    "price": 637800,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -5050,133 +5050,133 @@
   "2027-07-02|2027-07-05|CTS": {
    "price": 707800,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMDIoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMDUoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-02|2027-07-06|CTS": {
-   "price": 673000,
+   "price": 672800,
    "passengers": 1,
-   "at": "2026-12-04T10:02+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMDIoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMDYoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-03|2027-07-06|CTS": {
-   "price": 673000,
+   "price": 672800,
    "passengers": 1,
-   "at": "2026-12-04T10:02+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMDMoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMDYoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-03|2027-07-07|CTS": {
-   "price": 637800,
+   "price": 672800,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "대한항공"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMDMoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMDcoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-09|2027-07-12|CTS": {
-   "price": 709742,
+   "price": 708925,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMDkoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMTIoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-09|2027-07-13|CTS": {
-   "price": 699104,
+   "price": 684322,
    "passengers": 1,
-   "at": "2026-11-26T17:19+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMDkoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMTMoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-10|2027-07-13|CTS": {
-   "price": 685076,
+   "price": 684322,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMTAoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMTMoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-10|2027-07-14|CTS": {
-   "price": 685076,
+   "price": 684322,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMTAoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMTQoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-16|2027-07-19|CTS": {
-   "price": 949989,
+   "price": 948442,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMTYoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMTkoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-16|2027-07-20|CTS": {
-   "price": 841941,
+   "price": 841830,
    "passengers": 1,
-   "at": "2026-12-04T10:02+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMTYoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMjAoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-17|2027-07-20|CTS": {
-   "price": 842775,
+   "price": 841830,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMTcoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMjAoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-17|2027-07-21|CTS": {
-   "price": 818109,
+   "price": 817227,
    "passengers": 1,
-   "at": "2026-12-08T19:53+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMTcoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMjEoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-23|2027-07-26|CTS": {
-   "price": 948585,
+   "price": 948672,
    "passengers": 1,
-   "at": "2026-12-04T10:02+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjMoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMjYoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-23|2027-07-27|CTS": {
-   "price": 948585,
+   "price": 948672,
    "passengers": 1,
-   "at": "2026-12-04T10:02+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjMoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMjcoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-24|2027-07-27|CTS": {
-   "price": 948585,
+   "price": 948672,
    "passengers": 1,
-   "at": "2026-12-04T10:02+09:00",
+   "at": "2026-12-10T23:25+09:00",
    "airlines": [
     "Trinity Airways"
    ],
