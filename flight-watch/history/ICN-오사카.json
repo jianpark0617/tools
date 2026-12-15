@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-12T21:00+09:00",
-   "min_price": 280700,
-   "passengers": 1,
-   "depart": "2026-12-12",
-   "ret": "2026-12-16",
-   "airport": "KIX",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-12T23:00+09:00",
    "min_price": 280700,
    "passengers": 1,
@@ -4018,6 +4008,16 @@
    "airport": "KIX",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-12-15T11:00+09:00",
+   "min_price": 313617,
+   "passengers": 1,
+   "depart": "2027-01-30",
+   "ret": "2027-02-03",
+   "airport": "KIX",
+   "queried": 15,
+   "quick": true
   }
  ],
  "combos": {
@@ -4105,7 +4105,7 @@
   "2027-01-01|2027-01-05|KIX": {
    "price": 319900,
    "passengers": 1,
-   "at": "2026-12-15T09:00+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4121,11 +4121,11 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDIoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMDUoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-02|2027-01-06|KIX": {
-   "price": 327400,
+   "price": 318900,
    "passengers": 1,
-   "at": "2026-12-15T09:00+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
-    "에어서울"
+    "진에어"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDIoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMDYoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
@@ -4193,9 +4193,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTYoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMTkoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-16|2027-01-20|KIX": {
-   "price": 352100,
+   "price": 351900,
    "passengers": 1,
-   "at": "2026-12-14T23:28+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4222,7 +4222,7 @@
   "2027-01-23|2027-01-26|KIX": {
    "price": 348900,
    "passengers": 1,
-   "at": "2026-12-15T09:00+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4231,7 +4231,7 @@
   "2027-01-23|2027-01-27|KIX": {
    "price": 348900,
    "passengers": 1,
-   "at": "2026-12-15T09:00+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
     "진에어"
    ],
@@ -4247,27 +4247,27 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDItMDEoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-29|2027-02-02|KIX": {
-   "price": 341900,
+   "price": 323900,
    "passengers": 1,
-   "at": "2026-12-15T09:00+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
-    "에어서울"
+    "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDItMDIoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-30|2027-02-02|KIX": {
-   "price": 348900,
+   "price": 323900,
    "passengers": 1,
-   "at": "2026-12-15T09:00+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
-    "진에어"
+    "Trinity Airways"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMzAoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDItMDIoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-30|2027-02-03|KIX": {
-   "price": 313080,
+   "price": 313617,
    "passengers": 1,
-   "at": "2026-12-15T09:00+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
     "에어부산"
    ],
@@ -4355,9 +4355,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTkoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDItMjIoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-02-19|2027-02-23|KIX": {
-   "price": 347963,
+   "price": 339751,
    "passengers": 1,
-   "at": "2026-12-15T07:00+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
     "에어서울"
    ],
@@ -4375,7 +4375,7 @@
   "2027-02-20|2027-02-24|KIX": {
    "price": 331900,
    "passengers": 1,
-   "at": "2026-12-15T09:00+09:00",
+   "at": "2026-12-15T11:00+09:00",
    "airlines": [
     "에어서울"
    ],
