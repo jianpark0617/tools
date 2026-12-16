@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-15T05:00+09:00",
-   "min_price": 674252,
-   "passengers": 2,
-   "depart": "2027-01-30",
-   "ret": "2027-02-03",
-   "airport": "NRT",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-15T07:00+09:00",
    "min_price": 674252,
    "passengers": 2,
@@ -4018,6 +4008,16 @@
    "airport": "NRT",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-12-16T23:00+09:00",
+   "min_price": 744874,
+   "passengers": 2,
+   "depart": "2027-01-16",
+   "ret": "2027-01-19",
+   "airport": "NRT",
+   "queried": 15,
+   "quick": true
   }
  ],
  "combos": {
@@ -4103,9 +4103,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTYoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMTkoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-16|2027-01-19|NRT": {
-   "price": 745990,
+   "price": 744874,
    "passengers": 2,
-   "at": "2026-12-16T19:00+09:00",
+   "at": "2026-12-16T23:00+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
