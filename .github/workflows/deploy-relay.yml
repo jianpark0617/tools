@@ -146,9 +146,11 @@ jobs:
           [observability]
           enabled = true
 
-          # 빠른 조회 타이머 (UTC). 2시간마다 = 한국시간 매 짝수 시 +9h. 바꾸려면 여기만 고쳐요.
+          # 빠른 조회 타이머 (UTC). 지금은 꺼 둠: 2026-12-16 밤부터 Google이 자동 조회를 막아
+          # 결과가 0건이고 2시간마다 경고만 갔어요. 다시 켜려면 crons = ["0 */2 * * *"] 로 바꾸고
+          # 설치 워크플로를 다시 돌리세요.
           [triggers]
-          crons = ["0 */2 * * *"]
+          crons = []
 
           [[kv_namespaces]]
           binding = "STATE"
