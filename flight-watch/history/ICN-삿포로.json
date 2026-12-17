@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-13T19:00+09:00",
-   "min_price": 418000,
-   "passengers": 1,
-   "depart": "2027-03-13",
-   "ret": "2027-03-17",
-   "airport": "CTS",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-13T21:00+09:00",
    "min_price": 418000,
    "passengers": 1,
@@ -4018,6 +4008,16 @@
    "airport": "CTS",
    "queried": 15,
    "quick": true
+  },
+  {
+   "at": "2026-12-17T14:46+09:00",
+   "min_price": 638200,
+   "passengers": 1,
+   "depart": "2027-08-20",
+   "ret": "2027-08-24",
+   "airport": "CTS",
+   "queried": 60,
+   "quick": false
   }
  ],
  "combos": {
@@ -5273,9 +5273,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDgtMjAoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDgtMjMoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-08-20|2027-08-24|CTS": {
-   "price": 637800,
+   "price": 638200,
    "passengers": 1,
-   "at": "2026-12-12T23:45+09:00",
+   "at": "2026-12-17T14:46+09:00",
    "airlines": [
     "대한항공"
    ],
@@ -5318,9 +5318,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDgtMjcoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDgtMzEoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-08-28|2027-08-31|CTS": {
-   "price": 637800,
+   "price": 638200,
    "passengers": 1,
-   "at": "2026-12-12T23:45+09:00",
+   "at": "2026-12-17T14:46+09:00",
    "airlines": [
     "대한항공"
    ],
