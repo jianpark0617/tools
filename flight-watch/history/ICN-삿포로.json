@@ -14,21 +14,11 @@
   "passengers": 1
  },
  "last_alert": {
-  "price": 488700,
+  "price": 469300,
   "passengers": 1,
-  "at": "2026-12-18T14:15+09:00"
+  "at": "2026-12-19T14:04+09:00"
  },
  "runs": [
-  {
-   "at": "2026-11-13T23:00+09:00",
-   "min_price": 418000,
-   "passengers": 1,
-   "depart": "2027-03-13",
-   "ret": "2027-03-17",
-   "airport": "CTS",
-   "queried": 15,
-   "quick": true
-  },
   {
    "at": "2026-11-14T01:03+09:00",
    "min_price": 417200,
@@ -4018,27 +4008,19 @@
    "airport": "CTS",
    "queried": 60,
    "quick": false
+  },
+  {
+   "at": "2026-12-19T14:04+09:00",
+   "min_price": 469300,
+   "passengers": 1,
+   "depart": "2027-06-05",
+   "ret": "2027-06-09",
+   "airport": "CTS",
+   "queried": 60,
+   "quick": false
   }
  ],
  "combos": {
-  "2026-12-19|2026-12-22|CTS": {
-   "price": 761200,
-   "passengers": 1,
-   "at": "2026-12-13T22:22+09:00",
-   "airlines": [
-    "진에어"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMTkoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjYtMTItMjIoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
-  },
-  "2026-12-19|2026-12-23|CTS": {
-   "price": 738561,
-   "passengers": 1,
-   "at": "2026-12-13T22:22+09:00",
-   "airlines": [
-    "진에어"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMTkoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjYtMTItMjMoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
-  },
   "2026-12-25|2026-12-28|CTS": {
    "price": 861200,
    "passengers": 1,
@@ -4877,11 +4859,11 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDUoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMDgoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-06-05|2027-06-09|CTS": {
-   "price": 574208,
+   "price": 469300,
    "passengers": 1,
-   "at": "2026-12-12T23:45+09:00",
+   "at": "2026-12-19T14:04+09:00",
    "airlines": [
-    "Trinity Airways"
+    "진에어"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDYtMDUoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDYtMDkoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
@@ -5084,9 +5066,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMTYoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDctMjAoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-07-17|2027-07-20|CTS": {
-   "price": 843131,
+   "price": 847243,
    "passengers": 1,
-   "at": "2026-12-12T23:45+09:00",
+   "at": "2026-12-19T14:04+09:00",
    "airlines": [
     "Trinity Airways"
    ],
