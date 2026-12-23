@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-14T03:00+09:00",
-   "min_price": 417200,
-   "passengers": 1,
-   "depart": "2026-12-05",
-   "ret": "2026-12-09",
-   "airport": "CTS",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-14T05:00+09:00",
    "min_price": 417200,
    "passengers": 1,
@@ -4018,6 +4008,16 @@
    "airport": "CTS",
    "queried": 60,
    "quick": false
+  },
+  {
+   "at": "2026-12-23T14:55+09:00",
+   "min_price": 463882,
+   "passengers": 1,
+   "depart": "2027-01-23",
+   "ret": "2027-01-26",
+   "airport": "CTS",
+   "queried": 60,
+   "quick": false
   }
  ],
  "combos": {
@@ -4184,9 +4184,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjIoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDEtMjYoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
   },
   "2027-01-23|2027-01-26|CTS": {
-   "price": 555359,
+   "price": 463882,
    "passengers": 1,
-   "at": "2026-12-13T22:22+09:00",
+   "at": "2026-12-23T14:55+09:00",
    "airlines": [
     "Trinity Airways"
    ],
