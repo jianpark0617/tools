@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-15T19:00+09:00",
-   "min_price": 673862,
-   "passengers": 2,
-   "depart": "2027-01-30",
-   "ret": "2027-02-03",
-   "airport": "NRT",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-15T21:00+09:00",
    "min_price": 673902,
    "passengers": 2,
@@ -4018,6 +4008,16 @@
    "airport": "NRT",
    "queried": 60,
    "quick": false
+  },
+  {
+   "at": "2026-12-25T14:55+09:00",
+   "min_price": 704118,
+   "passengers": 2,
+   "depart": "2027-01-01",
+   "ret": "2027-01-05",
+   "airport": "NRT",
+   "queried": 60,
+   "quick": false
   }
  ],
  "combos": {
@@ -4067,9 +4067,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTUoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMTgoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-15|2027-01-18|NRT": {
-   "price": 807996,
+   "price": 817162,
    "passengers": 2,
-   "at": "2026-12-20T13:54+09:00",
+   "at": "2026-12-25T14:55+09:00",
    "airlines": [
     "에어부산"
    ],
@@ -4148,9 +4148,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjIoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMjUoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-22|2027-01-26|HND": {
-   "price": 910688,
+   "price": 912790,
    "passengers": 2,
-   "at": "2026-12-20T13:54+09:00",
+   "at": "2026-12-25T14:55+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4283,9 +4283,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDUoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMDgoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-05|2027-02-08|NRT": {
-   "price": 1125054,
+   "price": 1122710,
    "passengers": 2,
-   "at": "2026-12-23T14:55+09:00",
+   "at": "2026-12-25T14:55+09:00",
    "airlines": [
     "피치항공"
    ],
@@ -4337,9 +4337,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDYoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDItMTAoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-06|2027-02-10|NRT": {
-   "price": 1314146,
+   "price": 1253368,
    "passengers": 2,
-   "at": "2026-12-23T14:55+09:00",
+   "at": "2026-12-25T14:55+09:00",
    "airlines": [
     "ZIPAIR Tokyo"
    ],
@@ -4561,42 +4561,6 @@
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjcoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDMtMDMoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
-  "2026-12-25|2026-12-28|HND": {
-   "price": 1185600,
-   "passengers": 2,
-   "at": "2026-10-19T19:02+09:00",
-   "airlines": [
-    "피치항공"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjUoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjYtMTItMjgoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
-  "2026-12-25|2026-12-28|NRT": {
-   "price": 978658,
-   "passengers": 2,
-   "at": "2026-10-19T19:02+09:00",
-   "airlines": [
-    "에어부산"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjUoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjYtMTItMjgoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
-  "2026-12-25|2026-12-29|HND": {
-   "price": 1185600,
-   "passengers": 2,
-   "at": "2026-10-19T19:02+09:00",
-   "airlines": [
-    "피치항공"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjUoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjYtMTItMjkoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
-  "2026-12-25|2026-12-29|NRT": {
-   "price": 1011444,
-   "passengers": 2,
-   "at": "2026-10-19T19:02+09:00",
-   "airlines": [
-    "에어부산"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjUoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjYtMTItMjkoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
   "2026-12-26|2026-12-29|HND": {
    "price": 1185600,
    "passengers": 2,
@@ -4661,11 +4625,11 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDEoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMDUoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-01-01|2027-01-05|NRT": {
-   "price": 710834,
+   "price": 704118,
    "passengers": 2,
-   "at": "2026-12-20T13:54+09:00",
+   "at": "2026-12-25T14:55+09:00",
    "airlines": [
-    "에어서울"
+    "ZIPAIR Tokyo"
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDEoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMDUoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
