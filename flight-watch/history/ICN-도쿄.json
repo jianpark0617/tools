@@ -4561,42 +4561,6 @@
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjcoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDMtMDMoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
-  "2026-12-26|2026-12-29|HND": {
-   "price": 1185600,
-   "passengers": 2,
-   "at": "2026-10-19T19:02+09:00",
-   "airlines": [
-    "피치항공"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjYoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjYtMTItMjkoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
-  "2026-12-26|2026-12-29|NRT": {
-   "price": 1011444,
-   "passengers": 2,
-   "at": "2026-10-19T19:02+09:00",
-   "airlines": [
-    "에어부산"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjYoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjYtMTItMjkoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
-  "2026-12-26|2026-12-30|HND": {
-   "price": 1185600,
-   "passengers": 2,
-   "at": "2026-10-19T19:02+09:00",
-   "airlines": [
-    "피치항공"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjYoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjYtMTItMzAoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
-  "2026-12-26|2026-12-30|NRT": {
-   "price": 735000,
-   "passengers": 2,
-   "at": "2026-10-19T21:00+09:00",
-   "airlines": [
-    "에티오피아항공"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjYoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjYtMTItMzAoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
   "2027-01-01|2027-01-04|HND": {
    "price": 1138252,
    "passengers": 2,
