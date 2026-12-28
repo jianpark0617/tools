@@ -20,16 +20,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-15T23:00+09:00",
-   "min_price": 673902,
-   "passengers": 2,
-   "depart": "2027-01-30",
-   "ret": "2027-02-03",
-   "airport": "NRT",
-   "queried": 15,
-   "quick": true
-  },
-  {
    "at": "2026-11-16T01:00+09:00",
    "min_price": 673902,
    "passengers": 2,
@@ -4018,6 +4008,16 @@
    "airport": "HND",
    "queried": 60,
    "quick": false
+  },
+  {
+   "at": "2026-12-28T15:18+09:00",
+   "min_price": 1309238,
+   "passengers": 2,
+   "depart": "2027-02-05",
+   "ret": "2027-02-08",
+   "airport": "HND",
+   "queried": 60,
+   "quick": false
   }
  ],
  "combos": {
@@ -4274,9 +4274,9 @@
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMzAoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDItMDMoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
   "2027-02-05|2027-02-08|HND": {
-   "price": 1356524,
+   "price": 1309238,
    "passengers": 2,
-   "at": "2026-12-17T14:46+09:00",
+   "at": "2026-12-28T15:18+09:00",
    "airlines": [
     "피치항공"
    ],
