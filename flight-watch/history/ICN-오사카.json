@@ -4021,24 +4021,6 @@
   }
  ],
  "combos": {
-  "2027-01-01|2027-01-04|KIX": {
-   "price": 339900,
-   "passengers": 1,
-   "at": "2026-12-23T14:55+09:00",
-   "airlines": [
-    "진에어"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDEoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMDQoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
-  },
-  "2027-01-01|2027-01-05|KIX": {
-   "price": 310100,
-   "passengers": 1,
-   "at": "2026-12-25T14:55+09:00",
-   "airlines": [
-    "제주항공"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDEoAGoFEgNJQ05yBRIDS0lYGhwSCjIwMjctMDEtMDUoAGoFEgNLSVhyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
-  },
   "2027-01-02|2027-01-05|KIX": {
    "price": 327100,
    "passengers": 1,

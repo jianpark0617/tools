@@ -4021,24 +4021,6 @@
   }
  ],
  "combos": {
-  "2027-01-01|2027-01-04|CTS": {
-   "price": 656200,
-   "passengers": 1,
-   "at": "2026-12-13T22:22+09:00",
-   "airlines": [
-    "진에어"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDEoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDEtMDQoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
-  },
-  "2027-01-01|2027-01-05|CTS": {
-   "price": 586200,
-   "passengers": 1,
-   "at": "2026-12-13T22:22+09:00",
-   "airlines": [
-    "진에어"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDEoAGoFEgNJQ05yBRIDQ1RTGhwSCjIwMjctMDEtMDUoAGoFEgNDVFNyBRIDSUNOQgEBSAGYAQE=&hl=ko&curr=KRW"
-  },
   "2027-01-02|2027-01-05|CTS": {
    "price": 435200,
    "passengers": 1,
