@@ -4561,42 +4561,6 @@
    ],
    "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjcoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDMtMDMoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
   },
-  "2027-01-02|2027-01-05|HND": {
-   "price": 1197000,
-   "passengers": 2,
-   "at": "2026-12-16T20:43+09:00",
-   "airlines": [
-    "대한항공"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDIoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMDUoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
-  "2027-01-02|2027-01-05|NRT": {
-   "price": 710834,
-   "passengers": 2,
-   "at": "2026-12-20T13:54+09:00",
-   "airlines": [
-    "에어서울"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDIoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMDUoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
-  "2027-01-02|2027-01-06|HND": {
-   "price": 1143390,
-   "passengers": 2,
-   "at": "2026-12-20T13:54+09:00",
-   "airlines": [
-    "피치항공"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDIoAGoFEgNJQ05yBRIDSE5EGhwSCjIwMjctMDEtMDYoAGoFEgNITkRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
-  "2027-01-02|2027-01-06|NRT": {
-   "price": 677200,
-   "passengers": 2,
-   "at": "2026-12-20T13:54+09:00",
-   "airlines": [
-    "에어서울"
-   ],
-   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDIoAGoFEgNJQ05yBRIDTlJUGhwSCjIwMjctMDEtMDYoAGoFEgNOUlRyBRIDSUNOQgIBAUgBmAEB&hl=ko&curr=KRW"
-  },
   "2027-01-08|2027-01-11|HND": {
    "price": 959190,
    "passengers": 2,
